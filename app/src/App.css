@@ -1,0 +1,103 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+/* custom app styles */
+.app-container {
+  font-family: 'Arial', sans-serif;
+  background: #fff0f6;
+  min-height: 100vh;
+  padding: 2rem;
+}
+
+header h1 {
+  margin-bottom: 0.2rem;
+  color: #d63384;
+}
+
+header p {
+  margin-top: 0;
+  color: #6f42c1;
+}
+
+.congrats {
+  margin-top: 1rem;
+  background: #e0ffe0;
+  padding: 1rem;
+  border: 2px solid #28a745;
+  border-radius: 8px;
+  display: inline-block;
+}
+
+.congrats button {
+  margin-top: 0.5rem;
+  padding: 0.5rem 1rem;
+  background: #28a745;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* surprise section styling */
+.surprise {
+  margin-top: 2rem;
+  font-size: 1.25rem;
+  color: #d63384;
+}
+
+.secret {
+  margin: 1rem 0;
+  background: #ffe0f0;
+  padding: 1rem;
+  border-left: 4px solid #d63384;
+  font-style: italic;
+}
+
+.surprise button {
+  padding: 0.5rem 1rem;
+  background: #d63384;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
